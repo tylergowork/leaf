@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="mist" x2=".1" y2="1">
+      <stop stop-color="#9bcabc"/><stop offset="1" stop-color="#dff1df"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#d5ead6"/><stop offset=".4" stop-color="#b5ddd0"/><stop offset="1" stop-color="#fdfdf8"/>
+    </linearGradient>
+    <linearGradient id="trees" x2="0" y2="1">
+      <stop stop-color="#135a4e"/><stop offset="1" stop-color="#083e36"/>
+    </linearGradient>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".65" stop-color="#fbfcf8" stop-opacity="0"/><stop offset=".895" stop-color="#fbfcf8"/>
+    </linearGradient>
+    <path id="pine" d="M0 0 -4 17 -2 16 -9 29 -5 27 -13 43 -8 41 -17 56 -11 54 -20 68 -15 67 -23 81 -14 78 -25 94 -3 90 -3 102 3 102 3 90 26 94 15 78 23 81 13 63 19 65 9 48 14 51 6 34 10 35 3 18 5 19Z"/>
+    <g id="pines">
+      <use href="#pine" transform="translate(0 38) scale(.74)"/>
+      <use href="#pine" transform="translate(26 9) scale(.95)"/>
+      <use href="#pine" transform="translate(46 49) scale(.62)"/>
+      <use href="#pine" transform="translate(67 0) scale(1.1)"/>
+      <use href="#pine" transform="translate(91 29) scale(.85)"/>
+      <use href="#pine" transform="translate(112 58) scale(.54)"/>
+    </g>
+    <g id="ridge">
+      <use href="#pines" transform="translate(0 0) scale(.55)"/>
+      <use href="#pines" transform="translate(69 12) scale(.45)"/>
+      <use href="#pines" transform="translate(125 7) scale(.49)"/>
+      <use href="#pines" transform="translate(185 19) scale(.4)"/>
+      <use href="#pines" transform="translate(234 10) scale(.47)"/>
+      <path d="M-7 55q145-10 299 1v17l-148 -6 -151 -6Z"/>
+    </g>
+    <path id="bird" d="M0 0q10 0 16 8Q21-1 32-4" fill="none" stroke="#466e60" stroke-width="3.2" stroke-linecap="round"/>
+    <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+  </defs>
+  <g fill="#fffef2" opacity=".87">
+    <path d="M1430 231q34-4 57-3 27-15 69-8 53-13 102 2v9zM1168 300q55-3 89-2 36-9 63 0l53 2zm34 11q118-5 141 0z"/>
+    <path d="M-30 238q70-14 91-8 47-27 108 1l99 7zM79 249q68-5 124 0zm181 55q37-9 62-5 30-10 66 1l64 4z"/>
+  </g>
+  <use href="#bird" transform="translate(158 263) rotate(-9)"/>
+  <use href="#bird" transform="translate(208 233) scale(.68) rotate(8)"/>
+  <use href="#bird" transform="translate(234 273) scale(.54) rotate(-7)"/>
+  <use href="#bird" transform="translate(102 285) scale(.52) rotate(12)"/>
+  <path fill="#deeede" d="M0 351q81-9 139-34t119 1q88 36 128 33t123 31q80 38 171 50l160 15q100-2 208-56c82-38 126-15 213-46q94-36 168-29l171-44v290H0z"/>
+  <path fill="url(#mist)" d="M0 262c106 14 154 87 263 104s107 4 222 56 338 77 515 10c84-36 123-15 216-49s167-24 220-52 121-63 164-57v286H0Z"/>
+  <path fill="#86b7a6" d="M0 330c186 22 220 93 328 98s166 64 266 73q320 40 542-42 55-28 126-38 137-20 201-56t137-46v245H0z"/>
+  <path fill="#aed3bd" d="M0 438q102-67 243-28c94 27 136 68 294 91s385 1 518-26q206-69 257-45 110 29 288-63v203H0z"/>
+  <path fill="url(#lake)" d="M0 510h1600v390H0z"/>
+  <g fill="#699f8c">
+    <use href="#ridge" transform="translate(-20 325) rotate(16) scale(.86)"/>
+    <use href="#ridge" transform="translate(196 419) rotate(7) scale(.43)"/>
+    <path d="M0 378Q160 413 321 450T560 510H0z"/>
+    <use href="#ridge" transform="translate(1614 330) rotate(-18) scale(-1 .9)"/>
+    <path d="M1600 390c-183 38-269 93-482 120h482z"/>
+  </g>
+  <g fill="#438773">
+    <path d="M0 441q118 18 210 53l152 40Q116 533 0 545zm1600-46q-91 32-129 75t-192 52l321 9z"/>
+    <use href="#pines" transform="translate(-28 303) scale(1.6)"/>
+    <use href="#ridge" transform="translate(98 421) rotate(14) scale(.66)"/>
+    <use href="#ridge" transform="translate(1611 354) rotate(-18) scale(-.8 .95)"/>
+  </g>
+  <g stroke="#fffef1" stroke-width="2" stroke-linecap="round" opacity=".84">
+    <path d="M44 551h124m-53 7h138m-60 15h160m-249 36h200m-188 13h87m-24 17h58m-41 11h150m-66 31h70m880-131h229m-81 11h95m-50 21h120m-273 10h189m-109 12h79m-222 22h210m-48 7h90m-210 36h152"/>
+  </g>
+  <g fill="#287461">
+    <use href="#pines" transform="translate(-5 373) scale(1.7)"/>
+    <use href="#pines" transform="translate(1582 329) scale(-1.78 2.1)"/>
+    <use href="#pines" transform="translate(1430 497) scale(-.72 .78)"/>
+    <path d="M0 511q80-16 247 68L0 602zm1600-13q-73 8-128 44l-172 49 300-3z"/>
+  </g>
+  <g fill="url(#trees)">
+    <use href="#pine" transform="translate(18 318) scale(3.1)"/>
+    <use href="#pine" transform="translate(83 406) scale(2.6)"/>
+    <use href="#pine" transform="translate(130 512) scale(1.72)"/>
+    <use href="#pine" transform="translate(175 535) scale(1.65)"/>
+    <use href="#pine" transform="translate(1570 356) scale(3.1)"/>
+    <use href="#pine" transform="translate(1510 463) scale(2.5)"/>
+    <use href="#pine" transform="translate(1468 523) scale(1.7)"/>
+    <path d="M0 584c106 14 152 63 310 81l89 150H0zm1600 31q-101 13-260 94l-80 105h340z"/>
+  </g>
+  <path fill="url(#fade)" d="M0 0h1600v900H0z"/>
+  <path filter="url(#paper)" opacity=".052" d="M0 0h1600v900H0z"/>
+</svg>

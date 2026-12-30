@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leaf · A Markdown Reader for Chrome</title>
+<meta name="description" content="Read local Markdown in Chrome with a file tree, a clickable outline, Mermaid diagrams, math and dark mode. Free, with no account required.">
+<meta name="theme-color" content="#fbfcf7">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://tylergowork.github.io/leaf/">
+<link rel="alternate" hreflang="en" href="https://tylergowork.github.io/leaf/">
+<link rel="alternate" hreflang="zh-CN" href="https://tylergowork.github.io/leaf/zh/">
+<link rel="alternate" hreflang="x-default" href="https://tylergowork.github.io/leaf/">
+<meta property="og:title" content="Leaf · A Markdown Reader for Chrome">
+<meta property="og:description" content="Read local Markdown in Chrome with a file tree, a clickable outline, Mermaid diagrams, math and dark mode. Free, with no account required.">
+<meta property="og:url" content="https://tylergowork.github.io/leaf/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tylergowork.github.io/leaf/assets/reader-en.png">
+<link rel="icon" href="./assets/leaf.svg">
+<link rel="stylesheet" href="./site.css">
+<script defer src="./site.js"></script>
+</head>
+<body id="top">
+<header class="wrap"><a class="brand" href="#top" aria-label="Leaf home"><img width="36" height="36" src="./assets/leaf.svg" alt="">Leaf</a>
+<nav aria-label="Navigation">
+<a href="#features">Features</a>
+<a href="#start">Quick start</a>
+<a href="#faq">FAQ</a>
+<a class="language" href="./zh/" lang="zh-CN"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12h18"/></svg>简体中文</a>
+</nav></header>
+<main>
+<div class="landscape" aria-hidden="true"></div>
+<section class="intro">
+<h1>Read Markdown, <em>naturally.</em></h1>
+<p>Browse local folders, jump to any heading, and read your notes<br> in one beautifully simple Chrome tab.</p>
+<a class="cta" href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.25"/><path d="M12 7.75h9M8.32 14.13l-4.6-7.96M15.68 14.13l-4.53 7.84"/></svg>Add to Chrome<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+<small>Free for desktop Chrome &nbsp;·&nbsp; No account needed</small>
+</section>
+<section class="showcase" aria-label="Product preview">
+<div class="views" role="group" aria-label="Choose a screenshot">
+<button aria-pressed="true" data-image="./assets/reader-en.png" data-alt="Leaf reader with the file tree on the left and page outline on the right"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l5 5v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-17a1 1 0 0 1 1-1zM14 3v5h5M9 12h6m-6 4h5"/></svg>File tree</button>
+<button aria-pressed="false" data-image="./assets/diagrams-en.png" data-alt="A flowchart and a sequence diagram rendered from Mermaid"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="6" rx="1.5"/><rect x="2" y="16" width="7" height="6" rx="1.5"/><rect x="15" y="16" width="7" height="6" rx="1.5"/><path d="M12 8v4m-6.5 4v-4h13v4"/></svg>Diagrams</button>
+<button aria-pressed="false" data-image="./assets/dark-en.png" data-alt="Highlighted code and math in dark mode"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 14A9 9 0 0 1 10 3.2 9.25 9.25 0 1 0 20.8 14z"/></svg>Dark mode</button>
+</div>
+<button class="screen" aria-haspopup="dialog" aria-label="Enlarge screenshot">
+<img id="preview" src="./assets/reader-en.png" alt="Leaf reader with the file tree on the left and page outline on the right" width="1280" height="800" fetchpriority="high">
+<span><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M4 14v6h6M20 4l-6 6M4 20l6-6"/></svg></span></button>
+</section>
+<section id="features" class="wrap features" aria-label="Features">
+<div><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v2M2 7v12a2 2 0 0 0 2 2h15l3-11H5L2 21"/></svg><h2>Open the whole folder</h2><p>Keep related notes together. Press <kbd>/</kbd> to find a file by name or path, then follow links between documents.</p></div>
+<div><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-7-2-10-1v14q5-2 10 1 5-3 10-1V5q-5-1.5-10 1v14"/></svg><h2>Go straight to a section</h2><p>Use the outline to jump between headings. Enlarge a diagram, read a formula or switch to the Markdown source.</p></div>
+<div><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7.5 10V7a4.5 4.5 0 1 1 9 0v3M12 14v3"/></svg><h2>Keep your notes local</h2><p>Leaf renders documents in your browser and leaves your originals untouched. Save edits in your editor to refresh the preview.</p></div>
+</section>
+<div class="guide">
+<section class="wrap split" id="start">
+<div><h2>Start reading</h2><a class="cta" href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4.25"/><path d="M12 7.75h9M8.32 14.13l-4.6-7.96M15.68 14.13l-4.53 7.84"/></svg>Add to Chrome<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+<ol><li><h3>Install Leaf</h3><p>Choose <b>Add to Chrome</b> in the Chrome Web Store. Pin Leaf to your toolbar for easy access.</p></li>
+<li><h3>Choose your files</h3><p>Click the Leaf icon and choose <b>Open folder</b>, or drag a Markdown file into the reader.</p></li>
+<li><h3>Settle in</h3><p>Pick a document in the sidebar. Use <b>Aa</b> to adjust text size and width, or the moon icon for dark mode.</p></li></ol>
+</section></div>
+<section class="wrap split" id="faq">
+<div><h2>Common questions</h2><a class="contact" href="mailto:2018wpw@gmail.com">Contact the developer ↗</a></div>
+<div><details><summary>How do I open a .md file directly in Chrome?</summary><p>In Leaf, select <b>Aa → File URL access</b>. On the Chrome extension details page, turn on <b>Allow access to file URLs</b> and reload the file tab. This permission applies to local file URLs. You can leave it off and use the file picker instead.</p></details>
+<details><summary>Does Leaf upload my documents?</summary><p>Leaf processes documents locally and does not send them to the developer. Images linked from the web load from their original hosts. <a href="https://gist.github.com/2018wpw/7bec3b8d50940b10a117b280a3c541db">Read the privacy policy</a></p></details>
+<details><summary>What can I read with Leaf?</summary><p>Leaf displays Markdown files with tables, task lists, footnotes, highlighted code, KaTeX math and Mermaid diagrams. On a plain-text Markdown web page, click the Leaf icon to read a snapshot.</p></details>
+<details><summary>Is Leaf free?</summary><p>Yes. All reading features are free, with no ads or sign-up. Leaf runs in desktop Chrome and follows the browser language, with English and Simplified Chinese available.</p></details></div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top" aria-label="Leaf home"><img width="36" height="36" src="./assets/leaf.svg" alt="">Leaf</a><a href="https://gist.github.com/2018wpw/7bec3b8d50940b10a117b280a3c541db">Privacy policy</a><a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Chrome Web Store ↗</a></footer>
+<dialog aria-label="Screenshot"><form method="dialog"><button aria-label="Close"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form><img alt=""></dialog>
+</body>
+</html>
