@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://tylergowork.github.io/leaf/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/supporter/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/refunds/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/privacy/</loc></url>
   <url><loc>https://tylergowork.github.io/leaf/zh/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/zh/supporter/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/zh/terms/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/zh/refunds/</loc></url>
+  <url><loc>https://tylergowork.github.io/leaf/zh/privacy/</loc></url>
 </urlset>
