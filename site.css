@@ -204,3 +204,31 @@ footer{flex-wrap:wrap;gap:16px 24px}
   .flow{flex-wrap:wrap}
   .flow span{overflow-wrap:anywhere}
 }
+
+/* Optional PayPal links at the end of the page */
+#support { position:relative; isolation:isolate; overflow:hidden; margin-bottom:58px; padding:48px 6%; background:linear-gradient(108deg,#e6f4e9 36%,#f4f5de); border-radius:24px }
+#support::after { content:""; position:absolute; z-index:-1; right:0; bottom:0; width:47%; height:96%; background:url(assets/coffee.svg) right bottom / contain no-repeat }
+#support h2 { margin:13px 0; line-height:1.18; text-wrap:balance }
+#support:lang(zh-CN) h2 { letter-spacing:0; font-size:clamp(28px,3vw,40px) }
+#support p { color:#405d53; max-width:50ch; text-wrap:balance }
+#support .eyebrow { text-transform:none; letter-spacing:.05em; display:inline-flex; align-items:center; gap:7px }
+.tip-copy { max-width:55% }
+.tips { display:flex; gap:12px; margin:25px 0 12px }
+.tips a { display:inline-flex; justify-content:center; align-items:center; gap:12px; min-height:46px; width:102px; border-radius:12px; color:#09634d; font-size:18px; font-weight:600; border:1px solid #a5cebb; background:#ffffffeb; box-shadow:0 2px 3px #145d420b }
+.tips a::after { content:"↗"; font:normal 15px system-ui; color:#407c68 }
+.tips a:hover { color:white; background:var(--green); border-color:var(--green) }
+.tips a:hover::after { color:inherit }
+#support small { font-size:13px; color:#49665c }
+@media(max-width:960px) {
+  #support { padding:36px 4% }
+  #support::after { width:44% }
+  .tips { gap:9px }
+}
+@media(max-width:760px) {
+  #support { padding:32px 6% clamp(205px,54vw,280px); margin-bottom:36px }
+  #support::after { width:100%; height:clamp(200px,52vw,270px) }
+  .tip-copy { max-width:none }
+  #support h2 { font-size:34px }
+  .tips { margin-top:18px }
+  .tips a { gap:8px }
+}
