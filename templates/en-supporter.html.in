@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supporter Pack · Leaf</title>
+<meta name="description" content="Start with a weekly review, plan a project or sketch a decision tree. The optional Leaf Supporter Pack brings together 20 Markdown templates, 15 Mermaid diagrams and a practical guide in English and Chinese.">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://tylergowork.github.io/leaf/supporter/">
+<link rel="icon" href="../assets/leaf.svg">
+<link rel="stylesheet" href="../site.css?v=13">
+</head>
+<body>
+<header class="wrap subhead"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<nav aria-label="Navigation"><a href="../">Home</a><a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Get Leaf free ↗</a>@@switch@@</nav></header>
+<main class="wrap">
+<section class="pack detail">
+<div class="pack-copy">
+<span class="eyebrow">Leaf · Templates &amp; diagrams</span>
+<h1>Supporter Pack</h1>
+<p>Start with a weekly review, plan a project or sketch a decision tree. The optional Leaf Supporter Pack brings together 20 Markdown templates, 15 Mermaid diagrams and a practical guide in English and Chinese.</p>
+<p class="price">Planned one-time price · US$4.99</p>
+<p class="status">Preview only. Tips do not purchase or reserve the pack.</p>
+<div class="actions"><a class="cta" href="../samples/weekly-review-en.md" download>Download free sample (.md) ↓</a></div>
+</div>
+<aside class="desk" aria-label="Weekly review sample excerpt">
+<div class="sheet">
+<div class="filename"><i aria-hidden="true"></i> weekly-review.md</div>
+<h3>Weekly review</h3>
+<p>What would I stop doing if I only had four hours next week?</p>
+<div class="flow"><span>Review evidence</span>→<span>Repeat?</span>→<span>Schedule time</span></div>
+<div class="task">Reserve Monday morning for the shortcut test</div>
+</div></aside>
+</section>
+<section class="split contents">
+<div><h2>Inside the ZIP</h2><p>Both languages are included. Each template is an editable Markdown file.</p></div>
+<div><details><summary>20 Markdown templates</summary><p>Weekly review · Daily focus · Project brief · Meeting decisions · Decision record · Reading notes · Research ledger · Interview notes · Experiment plan · Bug report · Release checklist · Release notes · Retrospective · Incident timeline · Handover · How-to guide · Editorial calendar · Learning sprint · Trip planner · Knowledge index</p></details>
+<details><summary>15 Mermaid diagrams</summary><p>Weekly review · Task states · Milestones · Meeting loop · Decision tree · Evidence map · Interview branches · Experiment outcomes · Bug triage · Release gates · Incident review · Handover steps · Editorial pipeline · Study cycle · Folder map</p></details>
+<details><summary>Field guide &amp; linked index</summary><p>Follow three short workflows for planning your week, shipping a change and testing an idea. Learn how to link notes, edit a diagram and keep a folder portable.</p></details>
+</div></section>
+<section class="split contents">
+<div><h2>Try a template</h2><p>Download the free weekly review. Edit it in a text editor, then open it in Leaf to see the table, checklist and flowchart. No sign-up required.</p></div>
+<div><details><summary>View weekly review source</summary><pre><code># Weekly review · YYYY-MM-DD
+
+&gt; Keep one promise for next week. Start with evidence from your calendar.
+
+## Working notes
+
+| Outcome | Evidence | Carry forward |
+| --- | --- | --- |
+| Help page shipped | 3 readers found the answer | Add a shortcut |
+| … | … | … |
+
+## Next steps
+
+- [ ] Reserve Monday morning for the shortcut test
+- [ ] Add an action, an owner and a due date
+
+## Before closing
+
+What would I stop doing if I only had four hours next week?
+
+…
+
+## Plan next week
+
+```mermaid
+flowchart LR
+ A[Review evidence] --&gt; B{Repeat?}
+ B --&gt;|Yes| C[Schedule time]
+ B --&gt;|No| D[Drop or delegate]
+```
+</code></pre></details>
+<p class="hint">The sample is one of the 20 templates. The full set includes a separate version of each diagram.</p>
+<a class="contact" href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Install Leaf for free ↗</a></div>
+</section>
+<section class="split contents">
+<div><h2>Delivery &amp; use</h2><p>All reading features stay free.</p></div>
+<div class="delivery"><p>The sample is free. The full ZIP is not for sale yet. <a href="../#support">Tips for the developer</a> are entirely separate.</p>
+<p>Use the sample and pack for your own or client work. You may share finished documents, but may not redistribute or sell the templates themselves.</p>
+<p><a href="../terms/">Terms of Service</a> · <a href="../refunds/">Refunds &amp; Cancellation</a></p>
+<p>Questions? Email <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a></p></div>
+</section></main>
+<footer class="wrap"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<a href="../#support">Support Leaf</a>
+<a href="../supporter/">Templates</a>
+<a href="../terms/">Terms of Service</a>
+<a href="../refunds/">Refunds &amp; Cancellation</a>
+<a href="../privacy/">Privacy Policy</a>
+<a href="mailto:2018wpw@gmail.com">Contact</a>
+<a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Chrome Web Store ↗</a></footer>
+</body>
+</html>

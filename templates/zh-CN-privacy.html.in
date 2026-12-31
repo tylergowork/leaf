@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · Leaf</title>
+<meta name="description" content="Leaf 在本地处理 Markdown，开发者不会收到你的文档。阅读偏好和上次选择可以保存在设备中。在侧栏选择「关闭并清除上次选择」可清除该记录。外链图片可能向其所在网站发起请求。文件权限、本地路径和存储细节见扩展完整隐私政策。">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://tylergowork.github.io/leaf/zh/privacy/">
+<link rel="icon" href="../../assets/leaf.svg">
+<link rel="stylesheet" href="../../site.css?v=13">
+</head>
+<body>
+<header class="wrap subhead"><a class="brand" href="../" aria-label="Leaf 首页"><img width="36" height="36" src="../../assets/leaf.svg" alt="">Leaf</a>
+<nav aria-label="导航"><a href="../">首页</a><a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">免费安装 ↗</a>@@switch@@</nav></header>
+<main class="wrap policy">
+<span class="eyebrow">Leaf · 更新于 2026 年 12 月 30 日</span>
+<h1>隐私政策</h1>
+<section><h2>你的文档</h2><p>Leaf 在本地处理 Markdown，开发者不会收到你的文档。阅读偏好和上次选择可以保存在设备中。在侧栏选择「关闭并清除上次选择」可清除该记录。外链图片可能向其所在网站发起请求。文件权限、本地路径和存储细节见<a href="https://gist.github.com/2018wpw/7bec3b8d50940b10a117b280a3c541db">扩展完整隐私政策</a>。</p></section>
+<section><h2>阅读位置与复制路径</h2><p>从 1.4.0 起，Leaf 默认在本机记住最多 50 份本地文档的阅读比例，进度列表只保存文件标识摘要和比例。网页快照和指南不计入。可在「Aa → 阅读偏好」停用记忆，或点击「清除记录」并确认删除进度。停用或隐藏进度条不会删除记录。点击复制路径时，扩展会将可用的绝对路径、相对路径或文件名写入剪贴板，不读取剪贴板。</p></section>
+<section><h2>官网访问</h2><p>浏览官网和下载样例无需注册。网站在当前浏览器中记住你手动选择的语言。本站未添加访问统计、广告追踪器或跟踪 Cookie。网站托管于 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>，该服务会出于安全目的记录访问者的 IP 地址。Chrome 应用商店等外部网站适用各自的隐私政策。</p></section>
+<section><h2>邮件支持</h2><p>向 <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a> 发送邮件时，开发者会收到你的邮箱地址和主动提供的信息。邮件保存在支持邮箱，用于答复和处理问题，仅在提供支持或履行法定义务所需的时间内保留。请先移除截图中的敏感信息。</p></section>
+<section><h2>PayPal 自愿赞赏</h2><p>在扩展设置或官网点击赞赏金额后，浏览器会在新标签页打开 PayPal。Leaf 不会向 PayPal 发送文档、文件路径或阅读记录。PayPal 处理支付信息，并可能向开发者提供姓名、邮箱和交易信息，用于交易记录、答疑和退款处理。详见 <a href="https://www.paypal.com/c2/legalhub/paypal/privacy-full?locale.x=zh_C2">PayPal 隐私声明</a>。</p></section>
+<section><h2>你的选择</h2><p>需要访问、更正或删除开发者持有的个人信息，请联系 <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a>。法定记录保存要求可能限制删除。移除 Chrome 中的 Leaf 扩展可清除扩展本地数据。</p></section>
+</main>
+<footer class="wrap"><a class="brand" href="../" aria-label="Leaf 首页"><img width="36" height="36" src="../../assets/leaf.svg" alt="">Leaf</a>
+<a href="../#support">支持 Leaf</a>
+<a href="../supporter/">模板包</a>
+<a href="../terms/">服务条款</a>
+<a href="../refunds/">退款与取消政策</a>
+<a href="../privacy/">隐私政策</a>
+<a href="mailto:2018wpw@gmail.com">联系开发者</a>
+<a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Chrome 应用商店 ↗</a></footer>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refunds &amp; Cancellation · Leaf</title>
+<meta name="description" content="Leaf is free to install and use. All tips are optional. A tip does not purchase the template pack or unlock any features.">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://tylergowork.github.io/leaf/refunds/">
+<link rel="icon" href="../assets/leaf.svg">
+<link rel="stylesheet" href="../site.css?v=13">
+</head>
+<body>
+<header class="wrap subhead"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<nav aria-label="Navigation"><a href="../">Home</a><a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Get Leaf free ↗</a>@@switch@@</nav></header>
+<main class="wrap policy">
+<span class="eyebrow">Leaf · Updated December 30, 2026</span>
+<h1>Refunds &amp; Cancellation</h1>
+<section><h2>Free extension</h2><p>Leaf is free to install and use. All tips are optional. A tip does not purchase the template pack or unlock any features.</p></section>
+<section><h2>Before payment</h2><p>Selecting US$1, US$3 or US$5 opens PayPal. You can leave before confirming. A tip is a one-time payment to the developer with no subscription or renewal to cancel.</p></section>
+<section><h2>Refund requests</h2><p>For a mistaken or duplicate tip, email <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a> with the PayPal transaction ID, date, amount and reason for your request. Never include passwords or card details. The developer will review your request using the PayPal transaction record. Removing Leaf does not reverse a payment.</p></section>
+<section><h2>Unrecognized payments</h2><p>If you did not authorize a payment, report it to PayPal promptly through its Resolution Center. Your statutory rights remain unaffected.</p></section>
+</main>
+<footer class="wrap"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<a href="../#support">Support Leaf</a>
+<a href="../supporter/">Templates</a>
+<a href="../terms/">Terms of Service</a>
+<a href="../refunds/">Refunds &amp; Cancellation</a>
+<a href="../privacy/">Privacy Policy</a>
+<a href="mailto:2018wpw@gmail.com">Contact</a>
+<a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Chrome Web Store ↗</a></footer>
+</body>
+</html>

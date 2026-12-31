@@ -8,17 +8,30 @@
 <meta name="theme-color" content="#fbfcf7">
 <meta name="referrer" content="no-referrer">
 <link rel="canonical" href="https://tylergowork.github.io/leaf/">
-<link rel="alternate" hreflang="en" href="https://tylergowork.github.io/leaf/">
-<link rel="alternate" hreflang="zh-CN" href="https://tylergowork.github.io/leaf/zh/">
-<link rel="alternate" hreflang="x-default" href="https://tylergowork.github.io/leaf/">
 <meta property="og:title" content="Leaf · A Markdown Reader for Chrome">
 <meta property="og:description" content="Read local Markdown in Chrome with a file tree, a clickable outline, Mermaid diagrams, math and dark mode. Free, with no account required.">
 <meta property="og:url" content="https://tylergowork.github.io/leaf/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://tylergowork.github.io/leaf/assets/reader-en.png">
 <link rel="icon" href="./assets/leaf.svg">
-<link rel="stylesheet" href="./site.css?v=3">
+<link rel="stylesheet" href="./site.css?v=13">
 <script defer src="./site.js"></script>
+<link rel="alternate" hreflang="en" href="https://tylergowork.github.io/leaf/">
+<link rel="alternate" hreflang="zh-CN" href="https://tylergowork.github.io/leaf/zh/">
+<link rel="alternate" hreflang="zh-TW" href="https://tylergowork.github.io/leaf/zh-tw/">
+<link rel="alternate" hreflang="ja" href="https://tylergowork.github.io/leaf/ja/">
+<link rel="alternate" hreflang="ko" href="https://tylergowork.github.io/leaf/ko/">
+<link rel="alternate" hreflang="de" href="https://tylergowork.github.io/leaf/de/">
+<link rel="alternate" hreflang="es" href="https://tylergowork.github.io/leaf/es/">
+<link rel="alternate" hreflang="fr" href="https://tylergowork.github.io/leaf/fr/">
+<link rel="alternate" hreflang="it" href="https://tylergowork.github.io/leaf/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://tylergowork.github.io/leaf/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://tylergowork.github.io/leaf/ru/">
+<link rel="alternate" hreflang="id" href="https://tylergowork.github.io/leaf/id/">
+<link rel="alternate" hreflang="vi" href="https://tylergowork.github.io/leaf/vi/">
+<link rel="alternate" hreflang="x-default" href="https://tylergowork.github.io/leaf/">
+<link rel="stylesheet" href="/leaf/locale.css">
+<script src="/leaf/locale.js" data-base="/leaf/" data-default="en"></script>
 </head>
 <body id="top">
 <header class="wrap"><a class="brand" href="#top" aria-label="Leaf home"><img width="36" height="36" src="./assets/leaf.svg" alt="">Leaf</a>
@@ -27,7 +40,8 @@
 <a href="#start">Quick start</a>
 <a class="faq-nav" href="#faq">FAQ</a>
 <a class="pack-nav" href="./supporter/">Templates</a>
-<a class="language" href="./zh/" lang="zh-CN"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M3 12h18"/></svg>简体中文</a>
+<details class="locale"><summary aria-label="Language · English"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9.6"/><ellipse cx="12" cy="12" rx="4.3" ry="9.6"/><path d="M3 12h18"/></svg><span>English</span></summary>
+<div><a href="/leaf/" lang="en" hreflang="en" aria-current="true">English</a><a href="/leaf/zh/" lang="zh-CN" hreflang="zh-CN">简体中文</a><a href="/leaf/zh-tw/" lang="zh-TW" hreflang="zh-TW">繁體中文</a><a href="/leaf/ja/" lang="ja" hreflang="ja">日本語</a><a href="/leaf/ko/" lang="ko" hreflang="ko">한국어</a><a href="/leaf/de/" lang="de" hreflang="de">Deutsch</a><a href="/leaf/es/" lang="es" hreflang="es">Español</a><a href="/leaf/fr/" lang="fr" hreflang="fr">Français</a><a href="/leaf/it/" lang="it" hreflang="it">Italiano</a><a href="/leaf/pt-br/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a><a href="/leaf/ru/" lang="ru" hreflang="ru">Русский</a><a href="/leaf/id/" lang="id" hreflang="id">Bahasa Indonesia</a><a href="/leaf/vi/" lang="vi" hreflang="vi">Tiếng Việt</a></div></details>
 </nav></header>
 <main>
 <div class="landscape" aria-hidden="true"></div>
@@ -62,7 +76,7 @@
 <section class="wrap split" id="faq">
 <div><h2>Common questions</h2><a class="contact" href="mailto:2018wpw@gmail.com">Contact the developer ↗</a></div>
 <div><details><summary>How do I open a .md file directly in Chrome?</summary><p>In Leaf, select <b>Aa → File URL access</b>. On the Chrome extension details page, turn on <b>Allow access to file URLs</b> and reload the file tab. This permission applies to local file URLs. You can leave it off and use the file picker instead.</p></details>
-<details><summary>Does Leaf upload my documents?</summary><p>Leaf processes documents locally and does not send them to the developer. Images linked from the web load from their original hosts. <a href="https://gist.github.com/2018wpw/7bec3b8d50940b10a117b280a3c541db">Read the privacy policy</a></p></details>
+<details><summary>Does Leaf upload my documents?</summary><p>Leaf processes documents locally and does not send them to the developer. Images linked from the web load from their original hosts. <a href="./privacy/">Read the privacy policy</a></p></details>
 <details><summary>What can I read with Leaf?</summary><p>Leaf displays Markdown files with tables, task lists, footnotes, highlighted code, KaTeX math and Mermaid diagrams. On a plain-text Markdown web page, click the Leaf icon to read a snapshot.</p></details>
 <details><summary>Is Leaf free?</summary><p>Yes. All reading features are free, with no ads or sign-up.</p></details>
 <details><summary>Can I resume reading where I left off?</summary><p>Starting in 1.4.0, Leaf remembers your position in up to 50 local documents on this device. In <b>Aa → Reading</b>, turn off <b>Remember position</b> to stop saving or restoring positions. To delete existing records, choose <b>Clear</b> and confirm. Hiding the progress bar only changes what you see.</p></details>

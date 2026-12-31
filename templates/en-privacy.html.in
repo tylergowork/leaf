@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Leaf</title>
+<meta name="description" content="Leaf processes Markdown locally. The developer does not receive your documents. Reading settings and the last selection can be stored on your device. Choose “Close and forget last selection” in the sidebar to clear that selection. Linked images can send requests to their hosts. Read the full Chrome extension privacy policy for permissions, local paths and storage.">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://tylergowork.github.io/leaf/privacy/">
+<link rel="icon" href="../assets/leaf.svg">
+<link rel="stylesheet" href="../site.css?v=13">
+</head>
+<body>
+<header class="wrap subhead"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<nav aria-label="Navigation"><a href="../">Home</a><a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Get Leaf free ↗</a>@@switch@@</nav></header>
+<main class="wrap policy">
+<span class="eyebrow">Leaf · Updated December 30, 2026</span>
+<h1>Privacy Policy</h1>
+<section><h2>Your documents</h2><p>Leaf processes Markdown locally. The developer does not receive your documents. Reading settings and the last selection can be stored on your device. Choose “Close and forget last selection” in the sidebar to clear that selection. Linked images can send requests to their hosts. Read the <a href="https://gist.github.com/2018wpw/7bec3b8d50940b10a117b280a3c541db">full Chrome extension privacy policy</a> for permissions, local paths and storage.</p></section>
+<section><h2>Reading positions and copied paths</h2><p>Starting in 1.4.0, Leaf remembers up to 50 local reading positions on this device by default. The list contains only a hashed identifier and a reading fraction. Guides and web snapshots are excluded. Under Aa → Reading, disable remembering or select Clear and confirm to delete positions. Disabling or hiding the bar does not erase records. Copying a path writes the available absolute path, relative path or file name to your clipboard. Leaf does not read your clipboard.</p></section>
+<section><h2>This website</h2><p>The site remembers your language in this browser. You can browse this website and download the sample without an account. We do not add analytics, advertising trackers or tracking cookies. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> hosts the site and logs visitor IP addresses for security. External sites such as the Chrome Web Store have their own policies.</p></section>
+<section><h2>Support requests</h2><p>When you email <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a>, the developer receives your email address and the information you send. Messages are stored in the support mailbox to answer your request and resolve issues. Please remove sensitive details from screenshots. We keep correspondence for as long as necessary to handle support or meet legal obligations.</p></section>
+<section><h2>Optional PayPal tips</h2><p>Choosing an amount in Leaf or on this website opens PayPal in a new tab. Leaf does not send your document, file path or reading history to PayPal. PayPal handles payment details and may share your name, email and transaction information with the developer. These details are used for payment records, support and refunds. See the <a href="https://www.paypal.com/us/legalhub/paypal/privacy-full">PayPal Privacy Statement</a>.</p></section>
+<section><h2>Your choices</h2><p>Contact <a href="mailto:2018wpw@gmail.com">2018wpw@gmail.com</a> to request access, correction or deletion of information held by the developer. Legal recordkeeping requirements may limit deletion. To remove local extension data, remove Leaf from Chrome.</p></section>
+</main>
+<footer class="wrap"><a class="brand" href="../" aria-label="Leaf home"><img width="36" height="36" src=".././assets/leaf.svg" alt="">Leaf</a>
+<a href="../#support">Support Leaf</a>
+<a href="../supporter/">Templates</a>
+<a href="../terms/">Terms of Service</a>
+<a href="../refunds/">Refunds &amp; Cancellation</a>
+<a href="../privacy/">Privacy Policy</a>
+<a href="mailto:2018wpw@gmail.com">Contact</a>
+<a href="https://chromewebstore.google.com/detail/khibkdjnekdmolhjlgdlcdcmognjglfm">Chrome Web Store ↗</a></footer>
+</body>
+</html>

@@ -117,7 +117,7 @@ footer img{width:29px;height:29px}
 @media(max-width:540px){
   .landscape{top:192px;height:428px;--sun:5.6vw}
   nav{gap:16px}
-  nav a:nth-child(2){display:none}
+  nav>a:nth-child(2){display:none}
   .intro p{max-width:335px}
   .intro small{font-size:12px;background:#f6fbf1db;border-radius:15px;width:fit-content;margin:12px auto 0;padding:2px 10px}
   .intro p{text-wrap:balance;font-size:15px}
@@ -194,7 +194,7 @@ footer{flex-wrap:wrap;gap:16px 24px}
   footer{gap:14px 20px}
 }
 @media(max-width:540px){
-  .subhead nav a:nth-child(2){display:inline}
+  .subhead nav>a:nth-child(2){display:inline}
   .flow{gap:4px;font-size:11px}
   .flow span{padding:6px 4px}
 }
